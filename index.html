@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resume — Pojjaman Dechaphoom</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home">Resume</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#employment">Employment</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#others">Others</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header id="home" class="text-center header-section">
+  <img src="IMG_20251027_101709 (1).jpg" alt="Profile picture" class="profile-pic">
+  <h1>Pojjaman Dechaphoom</h1>
+  <p><em>Major: DIT</em> | Faculty of Engineering</p>
+  <p><a href="http://pim.ac.th" target="_blank" rel="noopener">PIM — Panyapiwat Institute of Management</a></p>
+</header>
+
+<main class="container mt-4">
+  <section id="about" class="card section-card">
+    <div class="card-body">
+      <h2>About Me</h2>
+      <hr>
+      <p>Hi, I'm Pojjaman. I am a DIT student interested in 3D and game art. I enjoy character design, learning modeling and basic animation. My goal is to work as a 3D Artist in the game industry.</p>
+    </div>
+  </section>
+
+  <section id="education" class="card section-card">
+    <div class="card-body">
+      <h2>Education</h2>
+      <hr>
+      <p>Currently studying DIT, Faculty of Engineering, at <a href="http://pim.ac.th" target="_blank" rel="noopener">PIM</a>.</p>
+    </div>
+  </section>
+
+  <section id="employment" class="card section-card">
+    <div class="card-body">
+      <h2>Employment History</h2>
+      <hr>
+      <p>No formal employment yet. Looking for internship opportunities and project experience.</p>
+    </div>
+  </section>
+
+  <section id="skills" class="card section-card">
+    <div class="card-body">
+      <h2>Skills</h2>
+      <hr>
+      <ul>
+        <li>3D Modeling (basic)</li>
+        <li>Low-poly modeling & texturing (beginner)</li>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Responsive design with Bootstrap</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="others" class="card section-card">
+    <div class="card-body">
+      <h2>Others</h2>
+      <hr>
+      <ul>
+        <li>Sample work: <a href="#" target="_blank" rel="noopener">Mini 3D Character (demo)</a></li>
+        <li>Interests: Game art, low-poly style, basic animation</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="card section-card">
+    <div class="card-body">
+      <h2>Contact</h2>
+      <hr>
+      <ol>
+        <li>Email: 6752101175<img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='18' height='18'><text y='14' font-family='Arial' font-size='14'>@</text></svg>" alt="at" class="at-icon">stu.pim.ac.th</li>
+        <li>Phone: 012-345-6789</li>
+        <li>Address: 999 Example Road, Test Subdistrict, Demo City, 99999</li>
+        <li>Social: <a href="#" target="_blank" rel="noopener">Facebook (example)</a></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Collapse navbar on link click (mobile)
+document.querySelectorAll('.nav-link').forEach(link => {
+  link.addEventListener('click', () => {
+    const nav = document.getElementById('navMenu');
+    const bs = bootstrap.Collapse.getOrCreateInstance(nav);
+    bs.hide();
+  });
+});
+</script>
+</body>
+</html>

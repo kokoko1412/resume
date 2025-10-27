@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Resume - พจมาน เดชภูมี</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+/* Blue-White theme stylesheet for resume */
+
+/* Palette */
+:root{
+  --bg-1: #f3f9ff;
+  --bg-2: #eaf6ff;
+  --card: #ffffff;
+  --accent: #2b9cff;
+  --accent-2: #86c8ff;
+  --muted: #6b7a89;
+  --text: #0f2533;
+  --glass: rgba(255,255,255,0.6);
+}
+
+/* Base */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%);
+  color: var(--text);
+  margin:0;
+  padding-top:76px; /* space for fixed navbar */
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* Navbar */
+.navbar{
+  backdrop-filter: blur(6px);
+  background: linear-gradient(90deg, rgba(255,255,255,0.85), rgba(240,250,255,0.6));
+  box-shadow: 0 6px 18px rgba(21,40,60,0.06);
+}
+.navbar .navbar-brand{
+  font-weight:700;
+  color: var(--accent) !important;
+  letter-spacing: .2px;
+}
+.navbar .nav-link{
+  color: var(--muted) !important;
+  transition: color .18s, transform .12s;
+}
+.navbar .nav-link:hover, .navbar .nav-link:focus{
+  color: var(--accent) !important;
+  transform: translateY(-1px);
+}
+
+/* Header card */
+.header-section{
+  max-width:960px;
+  margin: 18px auto;
+  padding: 40px 24px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.98), rgba(250,255,255,0.9));
+  border-radius: 14px;
+  text-align:center;
+  box-shadow: 0 10px 30px rgba(15,32,50,0.06);
+  border: 1px solid rgba(130,190,255,0.12);
+}
+.profile-pic{
+  width:160px;
+  height:160px;
+  object-fit:cover;
+  border-radius:50%;
+  display:block;
+  margin:0 auto 14px;
+  padding:4px;
+  background: linear-gradient(135deg,var(--accent),var(--accent-2));
+  box-shadow: 0 8px 20px rgba(43,156,204,0.18);
+  border:4px solid var(--card);
+}
+.header-section h1{
+  margin:.25rem 0 .2rem;
+  font-size:1.8rem;
+  font-weight:700;
+  color: #052533;
+}
+.header-section p{margin:.25rem 0;color:var(--muted)}
+.header-section a{color:var(--accent);font-weight:600;text-decoration:none}
+
+/* Section cards */
+.section-card{
+  max-width:960px;
+  margin:18px auto;
+  border-radius:12px;
+  overflow:hidden;
+  border:1px solid rgba(43,156,204,0.07);
+  background: linear-gradient(180deg, var(--card), rgba(250,255,255,0.98));
+  box-shadow: 0 8px 22px rgba(11,28,40,0.04);
+}
+.section-card .card-body{padding:22px 24px}
+.section-card h2{
+  margin:0 0 8px;
+  color:#06323f;
+  font-size:1.2rem;
+  font-weight:700;
+}
+.section-card hr{
+  height:4px;
+  width:72px;
+  background: linear-gradient(90deg,var(--accent),var(--accent-2));
+  border:0;
+  border-radius:2px;
+  margin:8px 0 18px;
+}
+
+/* Lists and text */
+.section-card ul{padding-left:1.25rem}
+.section-card li{margin:8px 0;color:var(--muted)}
+.section-card p{color:var(--text);line-height:1.5}
+
+/* Contact ordered list */
+.section-card ol{padding-left:1.1rem}
+.at-icon{vertical-align:middle;display:inline-block;width:18px;height:18px;margin:0 6px;filter:invert(10%) sepia(85%) saturate(300%) hue-rotate(175deg)}
+
+/* Buttons / links */
+a.btn-primary, .btn-primary{
+  background: linear-gradient(90deg,var(--accent),var(--accent-2));
+  border:0;
+  color:white;
+  box-shadow: 0 6px 16px rgba(43,156,204,0.16);
+}
+a:hover.btn-primary{opacity:.95}
+
+/* Footer spacing */
+main{padding:10px 16px 48px}
+
+/* Responsive behavior */
+@media (max-width:768px){
+  .profile-pic{width:124px;height:124px}
+  .header-section{padding:28px 16px}
+  .section-card .card-body{padding:16px}
+  .navbar .nav-link{padding:.5rem .5rem}
+}
+
+/* Accessibility focus */
+a:focus, button:focus, .nav-link:focus{
+  outline:3px solid rgba(43,156,204,0.18);
+  outline-offset:3px;
+  border-radius:6px;
+}
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+<div class="container-fluid">
+<a class="navbar-brand" href="#home">My Resume</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+<li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+<li class="nav-item"><a class="nav-link" href="#employment">Employment</a></li>
+<li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+<li class="nav-item"><a class="nav-link" href="#others">Others</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<header class="text-center bg-light p-5" id="home">
+<img src="https://via.placeholder.com/150" alt="profile" class="profile-pic" />
+<h1 class="mt-3">นางสาว พจมาน เดชภูมี</h1>
+<p><em>สาขา DIT</em> | คณะวิศวกรรมศาสตร์</p>
+<p><a href="http://pim.ac.th" target="_blank" rel="noopener">สถาบัน PIM</a></p>
+</header>
+
+<section id="about" class="container">
+<h2>About Me</h2>
+<hr>
+<p>สวัสดีครับ/ค่ะ ผม/ฉันชื่อ พจมาน เดชภูมี เป็นนักศึกษาสาขา <em>DIT</em> ที่สนใจงานด้าน 3D และ Game Art ชอบออกแบบตัวละครและเรียนรู้เทคนิคการทำโมเดลและแอนิเมชันพื้นฐาน เป้าหมายคือเป็น 3D Artist ในอุตสาหกรรมเกม</p>
+</section>
+
+<section id="education" class="bg-light container">
+<h2>Education</h2>
+<hr>
+<p>กำลังศึกษาที่ สาขา <em>DIT</em>, คณะวิศวกรรมศาสตร์, สถาบัน <a href="http://pim.ac.th" target="_blank" rel="noopener">PIM</a></p>
+</section>
+
+<section id="employment" class="container">
+<h2>Employment History</h2>
+<hr>
+<p>ยังไม่มีประสบการณ์ทำงานอย่างเป็นทางการ (นักศึกษาฝึกงาน/โครงการมหาวิทยาลัย)</p>
+</section>
+
+<section id="skills" class="bg-light container">
+<h2>Skills</h2>
+<hr>
+<ul>
+<li>3D Modeling (พื้นฐาน)</li>
+<li>Low-Poly Modeling และ Texturing (เริ่มต้น)</li>
+<li>HTML, CSS, JavaScript</li>
+<li>Bootstrap Responsive Design</li>
+</ul>
+</section>
+
+<section id="others" class="container">
+<h2>Others</h2>
+<hr>
+<ul>
+<li>ผลงานตัวอย่าง: <a href="#" target="_blank" rel="noopener">Mini 3D Character (Demo)</a></li>
+<li>ความสนใจ: Game Art, Low-Poly Style, Animation พื้นฐาน</li>
+</ul>
+</section>
+
+<section id="contact" class="container">
+<h2>Contact</h2>
+<hr>
+<ol>
+<li>อีเมล์: 6752101175<img src="data:image/svg+xml;utf8,<svg xmlns=http://www.w3.org/2000/svg width=20 height=20><text y=15 font-family=Arial font-size=16>@</text></svg>" alt="at" class="at-icon">stu.pim.ac.th</li>
+<li>เบอร์โทรศัพท์: 012-345-6789</li>
+<li>ที่อยู่: เลขที่ 999/9 หมู่บ้านตัวอย่าง ถนนทดสอบ ตำบลทดสอบ อำเภอเมือง จังหวัดตัวอย่าง 99999</li>
+<li>Facebook: coco jumbo (ตัวอย่าง)</li>
+</ol>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// ปิดเมนูอัตโนมัติหลังคลิก (มือถือ)
+const navLinks = document.querySelectorAll('.navbar .nav-link');
+const navbarCollapse = document.getElementById('navbarNav');
+navLinks.forEach(link => link.addEventListener('click', () => {
+  const bsCollapse = bootstrap.Collapse.getOrCreateInstance(navbarCollapse);
+  bsCollapse.hide();
+}));
+</script>
+</body>
+</html>
